@@ -22,7 +22,9 @@ export const USA_I_FOKUS_29_NOVEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-11-29T13:59:19+01:00",
   url: "/news/usa-i-fokus-29-november-2026-jobbdata-salesforce-marvell",
   featured: true,
-  imageAlt: "USA i fokus 29 november 2026 – vecka framåt med jobbdata, Fed och teknikrapporter.",
+  imageUrl: "/news/generated/usa-i-fokus-2026-11-29.png",
+  thumbnailImageUrl: "/news/generated/usa-i-fokus-2026-11-29.png",
+  imageAlt: "USA i fokus 2026-11-29 – DivLabs översikt över den amerikanska börsmarknaden inför Wall Streets öppning.",
   readingMinutes: 6,
   seoTitle: "Wall Street veckan: jobbdata, Salesforce och Marvell",
   seoDescription:
