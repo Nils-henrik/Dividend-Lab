@@ -20,7 +20,9 @@ export const BORSSVERIGE_29_NOVEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-11-29T08:25:51+01:00",
   url: "/news/borssverige-29-november-2026",
   featured: true,
-  imageAlt: "Veckan som kommer på Stockholmsbörsen med SKF Vertevo, Clas Ohlson och svensk inflation.",
+  imageUrl: "/news/generated/borssverige-2026-11-29.png",
+  thumbnailImageUrl: "/news/generated/borssverige-2026-11-29.png",
+  imageAlt: "BörsSverige 2026-11-29 – DivLabs morgonöversikt över svenska börsnyheter.",
   readingMinutes: 5,
   seoTitle: "Veckan som kommer: SKF Vertevo, Clas Ohlson och inflation",
   seoDescription:
