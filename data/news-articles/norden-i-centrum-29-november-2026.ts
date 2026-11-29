@@ -19,7 +19,9 @@ export const NORDEN_I_CENTRUM_29_NOVEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-11-29T08:08:21+01:00",
   url: "/news/norden-i-centrum-29-november-2026",
   featured: true,
-  imageAlt: "Veckan som kommer i Norden – Riksbankens stabilitetsrapport, Keskos emission och svensk inflation.",
+  imageUrl: "/news/generated/norden-i-centrum-2026-11-29.png",
+  thumbnailImageUrl: "/news/generated/norden-i-centrum-2026-11-29.png",
+  imageAlt: "Norden i centrum 2026-11-29 – DivLabs morgonöversikt över nordiska börsnyheter.",
   readingMinutes: 5,
   seoTitle: "Veckan som kommer: Riksbanken, Kesko och svensk inflation",
   seoDescription:
