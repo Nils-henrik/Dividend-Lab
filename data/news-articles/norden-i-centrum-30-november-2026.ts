@@ -20,7 +20,9 @@ export const NORDEN_I_CENTRUM_30_NOVEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-11-30T07:59:50+01:00",
   url: "/news/norden-i-centrum-30-november-2026",
   featured: true,
-  imageAlt: "Norden i centrum 30 november 2026 – Norse Atlantic och Riksbankens stabilitetsrapport.",
+  imageUrl: "/news/generated/norden-i-centrum-2026-11-30.png",
+  thumbnailImageUrl: "/news/generated/norden-i-centrum-2026-11-30.png",
+  imageAlt: "Norden i centrum 2026-11-30 – DivLabs morgonöversikt över nordiska börsnyheter.",
   readingMinutes: 4,
   seoTitle: "Norse ställer in Q3-rapporten – Norden i centrum",
   seoDescription:
