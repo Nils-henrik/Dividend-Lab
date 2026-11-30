@@ -19,7 +19,9 @@ export const BORSSVERIGE_30_NOVEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-11-30T08:20:49+01:00",
   url: "/news/borssverige-30-november-2026",
   featured: true,
-  imageAlt: "BörsSverige 30 november 2026 – rapportkalender för Sivers Semiconductors och Maximum Entertainment.",
+  imageUrl: "/news/generated/borssverige-2026-11-30.png",
+  thumbnailImageUrl: "/news/generated/borssverige-2026-11-30.png",
+  imageAlt: "BörsSverige 2026-11-30 – DivLabs morgonöversikt över svenska börsnyheter.",
   readingMinutes: 4,
   seoTitle: "Sivers rapporterar efter stängning – Maximum ställer in Q3",
   seoDescription:
