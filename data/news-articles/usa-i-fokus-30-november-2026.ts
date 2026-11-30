@@ -22,7 +22,9 @@ export const USA_I_FOKUS_30_NOVEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-11-30T14:03:07+01:00",
   url: "/news/usa-i-fokus-30-november-2026-terminer-ai-opec",
   featured: true,
-  imageAlt: "USA i fokus 30 november 2026 – Wall Street-terminer, AI-aktier och oljemarknad inför öppning.",
+  imageUrl: "/news/generated/usa-i-fokus-2026-11-30.png",
+  thumbnailImageUrl: "/news/generated/usa-i-fokus-2026-11-30.png",
+  imageAlt: "USA i fokus 2026-11-30 – DivLabs översikt över den amerikanska börsmarknaden inför Wall Streets öppning.",
   readingMinutes: 6,
   seoTitle: "Wall Street inför öppning: AI-terminer upp, OPEC+ avvaktar",
   seoDescription:
