@@ -18,7 +18,9 @@ export const BOLAGET_I_FOKUS_AEROWASH_30_NOVEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-11-30T11:00:30+01:00",
   url: "/news/bolaget-i-fokus-30-november-2026",
   featured: true,
-  imageAlt: "Bolaget i fokus 30 november 2026 – Aerowashs flygplanstvättrobot och Q3-resultat.",
+  imageUrl: "/news/generated/bolaget-i-fokus-2026-11-30.png",
+  thumbnailImageUrl: "/news/generated/bolaget-i-fokus-2026-11-30.png",
+  imageAlt: "Bolaget i fokus 2026-11-30 – DivLabs artikel om dagens mest intressanta bolagshändelse.",
   readingMinutes: 5,
   seoTitle: "Aerowash vänder till vinst i Q3 – Saudiordern lyfter",
   seoDescription:
