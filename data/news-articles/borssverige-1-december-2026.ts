@@ -19,6 +19,9 @@ export const BORSSVERIGE_1_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-01T08:21:38+01:00",
   url: "/news/borssverige-1-december-2026",
   featured: true,
+  imageUrl: "/news/generated/borssverige-2026-12-01.png",
+  thumbnailImageUrl: "/news/generated/borssverige-2026-12-01.png",
+  imageAlt: "BörsSverige 2026-12-01 – DivLabs morgonöversikt över svenska börsnyheter.",
   readingMinutes: 4,
   seoTitle: "SKF Vertevo till börsen – marginal, mål och utdelning",
   seoDescription:
