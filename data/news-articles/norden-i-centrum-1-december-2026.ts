@@ -20,7 +20,9 @@ export const NORDEN_I_CENTRUM_1_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-01T07:58:21+01:00",
   url: "/news/norden-i-centrum-1-december-2026",
   featured: true,
-  imageAlt: "Norden i centrum 1 december 2026 – Norse Atlantic, HydrogenPro och Sivers Semiconductors.",
+  imageUrl: "/news/generated/norden-i-centrum-2026-12-01.png",
+  thumbnailImageUrl: "/news/generated/norden-i-centrum-2026-12-01.png",
+  imageAlt: "Norden i centrum 2026-12-01 – DivLabs morgonöversikt över nordiska börsnyheter.",
   readingMinutes: 5,
   seoTitle: "Norse och HydrogenPro söker konkurs – Sivers tappar 67 procent",
   seoDescription:
