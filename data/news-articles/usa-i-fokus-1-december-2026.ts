@@ -21,7 +21,9 @@ export const USA_I_FOKUS_1_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-01T14:03:25+01:00",
   url: "/news/usa-i-fokus-1-december-2026-rubrik-ai-jolts-marvell",
   featured: true,
-  imageAlt: "USA i fokus 1 december 2026 – Rubriks rapport, AI-terminer och dagens JOLTS-statistik.",
+  imageUrl: "/news/generated/usa-i-fokus-2026-12-01.png",
+  thumbnailImageUrl: "/news/generated/usa-i-fokus-2026-12-01.png",
+  imageAlt: "USA i fokus 2026-12-01 – DivLabs översikt över den amerikanska börsmarknaden inför Wall Streets öppning.",
   readingMinutes: 6,
   seoTitle: "Wall Street: Rubrik faller, AI-terminer upp inför JOLTS",
   seoDescription:
