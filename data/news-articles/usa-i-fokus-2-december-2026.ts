@@ -20,7 +20,9 @@ export const USA_I_FOKUS_2_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-02T14:03:26+01:00",
   url: "/news/usa-i-fokus-2-december-2026-marvell-jolts-nasdaq",
   featured: true,
-  imageAlt: "USA i fokus 2 december 2026 – Marvells rapport, amerikansk arbetsmarknadsstatistik och Nasdaq-terminen inför Wall Streets öppning.",
+  imageUrl: "/news/generated/usa-i-fokus-2026-12-02.png",
+  thumbnailImageUrl: "/news/generated/usa-i-fokus-2026-12-02.png",
+  imageAlt: "USA i fokus 2026-12-02 – DivLabs översikt över den amerikanska börsmarknaden inför Wall Streets öppning.",
   readingMinutes: 6,
   seoTitle: "Wall Street: Marvell faller efter rapport, Nasdaq-termin ned",
   seoDescription:
