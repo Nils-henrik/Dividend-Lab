@@ -19,6 +19,9 @@ export const BORSSVERIGE_2_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-02T08:25:47+01:00",
   url: "/news/borssverige-2-december-2026",
   featured: true,
+  imageUrl: "/news/generated/borssverige-2026-12-02.png",
+  thumbnailImageUrl: "/news/generated/borssverige-2026-12-02.png",
+  imageAlt: "BörsSverige 2026-12-02 – DivLabs morgonöversikt över svenska börsnyheter.",
   readingMinutes: 5,
   seoTitle: "Minesto-emission ger hög utspädning – ZymIQ ökar förlusten",
   seoDescription:
