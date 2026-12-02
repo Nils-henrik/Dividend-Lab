@@ -17,6 +17,9 @@ export const BOLAGET_I_FOKUS_MUNTERS_2_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-02T10:58:23+01:00",
   url: "/news/bolaget-i-fokus-2-december-2026",
   featured: true,
+  imageUrl: "/news/generated/bolaget-i-fokus-2026-12-02.png",
+  thumbnailImageUrl: "/news/generated/bolaget-i-fokus-2026-12-02.png",
+  imageAlt: "Bolaget i fokus 2026-12-02 – DivLabs artikel om dagens mest intressanta bolagshändelse.",
   readingMinutes: 5,
   seoTitle: "Munters köper Exergenics – AI för effektiv datacenterkyla",
   seoDescription:
