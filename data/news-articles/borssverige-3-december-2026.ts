@@ -19,6 +19,9 @@ export const BORSSVERIGE_3_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-03T08:21:37+01:00",
   url: "/news/borssverige-3-december-2026",
   featured: true,
+  imageUrl: "/news/generated/borssverige-2026-12-03.png",
+  thumbnailImageUrl: "/news/generated/borssverige-2026-12-03.png",
+  imageAlt: "BörsSverige 2026-12-03 – DivLabs morgonöversikt över svenska börsnyheter.",
   readingMinutes: 5,
   seoTitle: "Volvo Cars tappar 17 procent – PowerCell får stororder",
   seoDescription:
