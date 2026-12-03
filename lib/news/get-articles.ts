@@ -1,3 +1,4 @@
+import { NORDEN_I_CENTRUM_3_DECEMBER_2026_ARTICLE } from "@/data/news-articles/norden-i-centrum-3-december-2026";
 import { USA_I_FOKUS_2_DECEMBER_2026_ARTICLE } from "@/data/news-articles/usa-i-fokus-2-december-2026";
 import { BOLAGET_I_FOKUS_MUNTERS_2_DECEMBER_2026_ARTICLE } from "@/data/news-articles/bolaget-i-fokus-2-december-2026";
 import { BORSSVERIGE_2_DECEMBER_2026_ARTICLE } from "@/data/news-articles/borssverige-2-december-2026";
@@ -280,6 +281,7 @@ function resolveNewsImagePath(path: string): string { return NEWS_IMAGE_ASSET_AL
 function resolveOptionalNewsImagePath(path: string | null | undefined): string | null | undefined { return path ? resolveNewsImagePath(path) : path; }
 function resolveNewsArticleImages(article: NewsArticle): NewsArticle { return { ...article, imageUrl: resolveOptionalNewsImagePath(article.imageUrl), thumbnailImageUrl: resolveOptionalNewsImagePath(article.thumbnailImageUrl), sections: article.sections?.map((section) => section.inlineImage ? { ...section, inlineImage: { ...section.inlineImage, src: resolveNewsImagePath(section.inlineImage.src) } } : section) }; }
 const PUBLISHED_NEWS_ARTICLES: NewsArticle[] = [
+  applyNewsSearchSeo(NORDEN_I_CENTRUM_3_DECEMBER_2026_ARTICLE),
   applyNewsSearchSeo(USA_I_FOKUS_2_DECEMBER_2026_ARTICLE),
   applyNewsSearchSeo(BOLAGET_I_FOKUS_MUNTERS_2_DECEMBER_2026_ARTICLE),
   applyNewsSearchSeo(BORSSVERIGE_2_DECEMBER_2026_ARTICLE),
