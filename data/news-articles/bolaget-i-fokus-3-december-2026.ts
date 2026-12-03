@@ -18,6 +18,9 @@ export const BOLAGET_I_FOKUS_INTEGRUM_3_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-03T11:04:12+01:00",
   url: "/news/bolaget-i-fokus-3-december-2026",
   featured: true,
+  imageUrl: "/news/generated/bolaget-i-fokus-2026-12-03.png",
+  thumbnailImageUrl: "/news/generated/bolaget-i-fokus-2026-12-03.png",
+  imageAlt: "Bolaget i fokus 2026-12-03 – DivLabs artikel om dagens mest intressanta bolagshändelse.",
   readingMinutes: 5,
   seoTitle: "Integrum växer 47 procent – EBITDA vänder till plus",
   seoDescription:
