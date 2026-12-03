@@ -20,6 +20,9 @@ export const NORDEN_I_CENTRUM_3_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-03T08:02:24+01:00",
   url: "/news/norden-i-centrum-3-december-2026",
   featured: true,
+  imageUrl: "/news/generated/norden-i-centrum-2026-12-03.png",
+  thumbnailImageUrl: "/news/generated/norden-i-centrum-2026-12-03.png",
+  imageAlt: "Norden i centrum 2026-12-03 – DivLabs morgonöversikt över nordiska börsnyheter.",
   readingMinutes: 5,
   seoTitle: "Clas Ohlson lyfter vinsten – Merus får rekordorder",
   seoDescription:
