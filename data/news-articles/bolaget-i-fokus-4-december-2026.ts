@@ -18,7 +18,9 @@ export const BOLAGET_I_FOKUS_NORION_4_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-04T11:05:41+01:00",
   url: "/news/bolaget-i-fokus-4-december-2026",
   featured: true,
-  imageAlt: "Bolaget i fokus 2026-12-04 – DivLabs fördjupning om Norion Banks portföljförsäljning och aktieåterköp.",
+  imageUrl: "/news/generated/bolaget-i-fokus-2026-12-04.png",
+  thumbnailImageUrl: "/news/generated/bolaget-i-fokus-2026-12-04.png",
+  imageAlt: "Bolaget i fokus 2026-12-04 – DivLabs artikel om dagens mest intressanta bolagshändelse.",
   readingMinutes: 4,
   seoTitle: "Norion säljer NPL-portfölj – återköp på 500 MSEK",
   seoDescription:
