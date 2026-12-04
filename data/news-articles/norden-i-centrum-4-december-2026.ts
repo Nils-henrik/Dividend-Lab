@@ -19,6 +19,8 @@ export const NORDEN_I_CENTRUM_4_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-04T08:08:27+01:00",
   url: "/news/norden-i-centrum-4-december-2026",
   featured: true,
+  imageUrl: "/news/generated/norden-i-centrum-2026-12-04.png",
+  thumbnailImageUrl: "/news/generated/norden-i-centrum-2026-12-04.png",
   imageAlt: "Norden i centrum 2026-12-04 – DivLabs morgonöversikt över nordiska börsnyheter.",
   readingMinutes: 4,
   seoTitle: "Xspray tar in 151 MSEK – avnoteringskrav mot Vimab",
