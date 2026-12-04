@@ -19,7 +19,9 @@ export const USA_I_FOKUS_4_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-04T13:58:18+01:00",
   url: "/news/usa-i-fokus-4-december-2026-nasdaq-salesforce-jobbrapport",
   featured: true,
-  imageAlt: "USA i fokus 4 december 2026 – Nasdaq-terminen, Salesforce och USA:s jobbrapport inför Wall Streets öppning.",
+  imageUrl: "/news/generated/usa-i-fokus-2026-12-04.png",
+  thumbnailImageUrl: "/news/generated/usa-i-fokus-2026-12-04.png",
+  imageAlt: "USA i fokus 2026-12-04 – DivLabs översikt över den amerikanska börsmarknaden inför Wall Streets öppning.",
   readingMinutes: 6,
   seoTitle: "Wall Street: Nasdaq-terminen faller inför jobbrapporten",
   seoDescription:
