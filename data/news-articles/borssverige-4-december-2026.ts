@@ -17,7 +17,9 @@ export const BORSSVERIGE_4_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-04T08:24:45+01:00",
   url: "/news/borssverige-4-december-2026",
   featured: true,
-  imageAlt: "BörsSverige 2026-12-04 – WeSports Black Week och förändrade digitala köpvägar.",
+  imageUrl: "/news/generated/borssverige-2026-12-04.png",
+  thumbnailImageUrl: "/news/generated/borssverige-2026-12-04.png",
+  imageAlt: "BörsSverige 2026-12-04 – DivLabs morgonöversikt över svenska börsnyheter.",
   readingMinutes: 4,
   seoTitle: "WeSports Black Week: Master Fitness växer 75 procent",
   seoDescription:
