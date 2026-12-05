@@ -20,7 +20,9 @@ export const NORDEN_I_CENTRUM_5_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-05T07:57:43+01:00",
   url: "/news/norden-i-centrum-5-december-2026",
   featured: true,
-  imageAlt: "Norden i centrum 2026-12-05 – DivLabs sammanfattning av veckans viktigaste nordiska börsnyheter.",
+  imageUrl: "/news/generated/norden-i-centrum-2026-12-05.png",
+  thumbnailImageUrl: "/news/generated/norden-i-centrum-2026-12-05.png",
+  imageAlt: "Norden i centrum 2026-12-05 – DivLabs morgonöversikt över nordiska börsnyheter.",
   readingMinutes: 5,
   seoTitle: "Veckan som gått: Clas Ohlson, Acast, Norion och Merus",
   seoDescription:
