@@ -20,7 +20,9 @@ export const BORSSVERIGE_5_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-05T08:18:14+01:00",
   url: "/news/borssverige-5-december-2026",
   featured: true,
-  imageAlt: "BörsSverige 2026-12-05 – DivLabs veckosammanfattning över svenska börsnyheter.",
+  imageUrl: "/news/generated/borssverige-2026-12-05.png",
+  thumbnailImageUrl: "/news/generated/borssverige-2026-12-05.png",
+  imageAlt: "BörsSverige 2026-12-05 – DivLabs morgonöversikt över svenska börsnyheter.",
   readingMinutes: 5,
   seoTitle: "Veckan som gått: Svensk inflation 1,9 procent och Volvo Cars",
   seoDescription:
