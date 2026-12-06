@@ -20,6 +20,9 @@ export const BORSSVERIGE_6_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-06T08:23:56+01:00",
   url: "/news/borssverige-6-december-2026",
   featured: true,
+  imageUrl: "/news/generated/borssverige-2026-12-06.png",
+  thumbnailImageUrl: "/news/generated/borssverige-2026-12-06.png",
+  imageAlt: "BörsSverige 2026-12-06 – DivLabs morgonöversikt över svenska börsnyheter.",
   readingMinutes: 5,
   seoTitle: "Veckan som kommer: Systemair, Svolder, BNP och KPI",
   seoDescription:
