@@ -21,7 +21,9 @@ export const NORDEN_I_CENTRUM_6_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-06T07:57:55+01:00",
   url: "/news/norden-i-centrum-6-december-2026",
   featured: true,
-  imageAlt: "Norden i centrum 2026-12-06 – DivLabs översikt över den kommande nordiska börsveckan.",
+  imageUrl: "/news/generated/norden-i-centrum-2026-12-06.png",
+  thumbnailImageUrl: "/news/generated/norden-i-centrum-2026-12-06.png",
+  imageAlt: "Norden i centrum 2026-12-06 – DivLabs morgonöversikt över nordiska börsnyheter.",
   readingMinutes: 5,
   seoTitle: "Veckan som kommer: Nordisk inflation och Boliden-guidning",
   seoDescription:
