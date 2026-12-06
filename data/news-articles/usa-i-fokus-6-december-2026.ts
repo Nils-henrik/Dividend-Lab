@@ -19,6 +19,9 @@ export const USA_I_FOKUS_6_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-06T13:58:49+01:00",
   url: "/news/usa-i-fokus-6-december-2026-fed-kpi-broadcom",
   featured: true,
+  imageUrl: "/news/generated/usa-i-fokus-2026-12-06.png",
+  thumbnailImageUrl: "/news/generated/usa-i-fokus-2026-12-06.png",
+  imageAlt: "USA i fokus 2026-12-06 – DivLabs översikt över den amerikanska börsmarknaden inför Wall Streets öppning.",
   readingMinutes: 5,
   seoTitle: "Wall Street nästa vecka: Fed, KPI och Broadcom",
   seoDescription:
