@@ -19,6 +19,9 @@ export const NORDEN_I_CENTRUM_7_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-07T08:12:25+01:00",
   url: "/news/norden-i-centrum-7-december-2026",
   featured: true,
+  imageUrl: "/news/generated/norden-i-centrum-2026-12-07.png",
+  thumbnailImageUrl: "/news/generated/norden-i-centrum-2026-12-07.png",
+  imageAlt: "Norden i centrum 2026-12-07 – DivLabs morgonöversikt över nordiska börsnyheter.",
   readingMinutes: 4,
   seoTitle: "Kongsberg får missilorder – Storebrand utser ny vd",
   seoDescription:
