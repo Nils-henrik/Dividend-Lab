@@ -20,6 +20,9 @@ export const USA_I_FOKUS_7_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-07T14:03:15+01:00",
   url: "/news/usa-i-fokus-7-december-2026-nvidia-lilly-fed",
   featured: true,
+  imageUrl: "/news/generated/usa-i-fokus-2026-12-07.png",
+  thumbnailImageUrl: "/news/generated/usa-i-fokus-2026-12-07.png",
+  imageAlt: "USA i fokus 2026-12-07 – DivLabs översikt över den amerikanska börsmarknaden inför Wall Streets öppning.",
   readingMinutes: 5,
   seoTitle: "USA i fokus: Nvidia faller – Lilly stiger",
   seoDescription:
