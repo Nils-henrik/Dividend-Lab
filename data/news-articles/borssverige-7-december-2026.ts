@@ -19,7 +19,9 @@ export const BORSSVERIGE_7_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-07T08:26:20+01:00",
   url: "/news/borssverige-7-december-2026",
   featured: true,
-  imageAlt: "BörsSverige 7 december 2026 – svenska bolag med kapitalstruktur och emissioner i fokus.",
+  imageUrl: "/news/generated/borssverige-2026-12-07.png",
+  thumbnailImageUrl: "/news/generated/borssverige-2026-12-07.png",
+  imageAlt: "BörsSverige 2026-12-07 – DivLabs morgonöversikt över svenska börsnyheter.",
   readingMinutes: 4,
   seoTitle: "SBB-stämma och emissioner i fokus på Stockholmsbörsen",
   seoDescription:
