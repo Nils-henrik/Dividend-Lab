@@ -21,7 +21,9 @@ export const USA_I_FOKUS_9_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-09T14:02:41+01:00",
   url: "/news/usa-i-fokus-9-december-2026-fed-synopsys-gamestop",
   featured: true,
-  imageAlt: "USA i fokus 9 december 2026 – marknadsläget inför Fed-beskedet och Wall Streets öppning.",
+  imageUrl: "/news/generated/usa-i-fokus-2026-12-09.png",
+  thumbnailImageUrl: "/news/generated/usa-i-fokus-2026-12-09.png",
+  imageAlt: "USA i fokus 2026-12-09 – DivLabs översikt över den amerikanska börsmarknaden inför Wall Streets öppning.",
   readingMinutes: 5,
   seoTitle: "USA i fokus: Fed, Synopsys och GameStop",
   seoDescription:
