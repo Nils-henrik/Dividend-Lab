@@ -19,7 +19,9 @@ export const NORDEN_I_CENTRUM_9_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-09T08:01:53+01:00",
   url: "/news/norden-i-centrum-9-december-2026",
   featured: true,
-  imageAlt: "Norden i centrum 9 december 2026 – Devyser och T-DRILL inför den nordiska börsdagen.",
+  imageUrl: "/news/generated/norden-i-centrum-2026-12-09.png",
+  thumbnailImageUrl: "/news/generated/norden-i-centrum-2026-12-09.png",
+  imageAlt: "Norden i centrum 2026-12-09 – DivLabs morgonöversikt över nordiska börsnyheter.",
   readingMinutes: 4,
   seoTitle: "Devyser sänker tillväxtmål – T-DRILL mot börspremiär",
   seoDescription:
