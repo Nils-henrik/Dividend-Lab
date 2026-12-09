@@ -18,6 +18,9 @@ export const BOLAGET_I_FOKUS_ATRIUM_LJUNGBERG_9_DECEMBER_2026_ARTICLE: NewsArtic
   publishedAt: "2026-12-09T11:05:42+01:00",
   url: "/news/bolaget-i-fokus-9-december-2026",
   featured: true,
+  imageUrl: "/news/generated/bolaget-i-fokus-2026-12-09.png",
+  thumbnailImageUrl: "/news/generated/bolaget-i-fokus-2026-12-09.png",
+  imageAlt: "Bolaget i fokus 2026-12-09 – DivLabs artikel om dagens mest intressanta bolagshändelse.",
   readingMinutes: 4,
   seoTitle: "Atrium Ljungberg säljer byggrätter – ny bostadsstrategi",
   seoDescription:
