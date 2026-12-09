@@ -19,6 +19,9 @@ export const BORSSVERIGE_9_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-09T08:26:38+01:00",
   url: "/news/borssverige-9-december-2026",
   featured: true,
+  imageUrl: "/news/generated/borssverige-2026-12-09.png",
+  thumbnailImageUrl: "/news/generated/borssverige-2026-12-09.png",
+  imageAlt: "BörsSverige 2026-12-09 – DivLabs morgonöversikt över svenska börsnyheter.",
   readingMinutes: 4,
   seoTitle: "BörsSverige: konsumtion, Inwidos mål och Bahnhof-budet",
   seoDescription:
