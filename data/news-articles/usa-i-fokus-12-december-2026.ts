@@ -20,7 +20,9 @@ export const USA_I_FOKUS_12_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-12T14:04:01+01:00",
   url: "/news/usa-i-fokus-12-december-2026-fed-kpi-ai-broadcom",
   featured: true,
-  imageAlt: "USA i fokus 12 december 2026 – veckans viktigaste händelser på Wall Street.",
+  imageUrl: "/news/generated/usa-i-fokus-2026-12-12.png",
+  thumbnailImageUrl: "/news/generated/usa-i-fokus-2026-12-12.png",
+  imageAlt: "USA i fokus 2026-12-12 – DivLabs översikt över den amerikanska börsmarknaden inför Wall Streets öppning.",
   readingMinutes: 5,
   seoTitle: "Wall Street veckan: Fed, KPI och AI-oro",
   seoDescription:
