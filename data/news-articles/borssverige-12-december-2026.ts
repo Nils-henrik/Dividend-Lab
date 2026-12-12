@@ -20,6 +20,9 @@ export const BORSSVERIGE_12_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-12T08:17:31+01:00",
   url: "/news/borssverige-12-december-2026",
   featured: true,
+  imageUrl: "/news/generated/borssverige-2026-12-12.png",
+  thumbnailImageUrl: "/news/generated/borssverige-2026-12-12.png",
+  imageAlt: "BörsSverige 2026-12-12 – DivLabs morgonöversikt över svenska börsnyheter.",
   readingMinutes: 5,
   seoTitle: "Systemair tappar marginal – Boliden guidar för 2027",
   seoDescription:
