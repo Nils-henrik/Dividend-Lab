@@ -20,6 +20,9 @@ export const NORDEN_I_CENTRUM_12_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-12T08:05:00+01:00",
   url: "/news/norden-i-centrum-12-december-2026",
   featured: true,
+  imageUrl: "/news/generated/norden-i-centrum-2026-12-12.png",
+  thumbnailImageUrl: "/news/generated/norden-i-centrum-2026-12-12.png",
+  imageAlt: "Norden i centrum 2026-12-12 – DivLabs morgonöversikt över nordiska börsnyheter.",
   readingMinutes: 5,
   seoTitle: "Nordisk inflation och Rustas Q2 – veckan som gått",
   seoDescription:
