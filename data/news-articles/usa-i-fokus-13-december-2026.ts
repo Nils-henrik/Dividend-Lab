@@ -21,6 +21,9 @@ export const USA_I_FOKUS_13_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-13T14:04:07+01:00",
   url: "/news/usa-i-fokus-13-december-2026-oracle-micron-ppi-detaljhandel",
   featured: true,
+  imageUrl: "/news/generated/usa-i-fokus-2026-12-13.png",
+  thumbnailImageUrl: "/news/generated/usa-i-fokus-2026-12-13.png",
+  imageAlt: "USA i fokus 2026-12-13 – DivLabs översikt över den amerikanska börsmarknaden inför Wall Streets öppning.",
   readingMinutes: 5,
   seoTitle: "Wall Street veckan: Oracle, Micron och USA-data",
   seoDescription:
