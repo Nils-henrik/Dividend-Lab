@@ -20,6 +20,9 @@ export const NORDEN_I_CENTRUM_13_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-13T08:01:10+01:00",
   url: "/news/norden-i-centrum-13-december-2026",
   featured: true,
+  imageUrl: "/news/generated/norden-i-centrum-2026-12-13.png",
+  thumbnailImageUrl: "/news/generated/norden-i-centrum-2026-12-13.png",
+  imageAlt: "Norden i centrum 2026-12-13 – DivLabs morgonöversikt över nordiska börsnyheter.",
   readingMinutes: 5,
   seoTitle: "Riksbanken, Norges Bank och SkiStar – veckan som kommer",
   seoDescription:
