@@ -20,6 +20,9 @@ export const BORSSVERIGE_13_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-13T08:26:14+01:00",
   url: "/news/borssverige-13-december-2026",
   featured: true,
+  imageUrl: "/news/generated/borssverige-2026-12-13.png",
+  thumbnailImageUrl: "/news/generated/borssverige-2026-12-13.png",
+  imageAlt: "BörsSverige 2026-12-13 – DivLabs morgonöversikt över svenska börsnyheter.",
   readingMinutes: 5,
   seoTitle: "Riksbankens räntebesked och SkiStars rapport i fokus",
   seoDescription:
