@@ -17,6 +17,9 @@ export const BORSSVERIGE_14_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-14T08:20:23+01:00",
   url: "/news/borssverige-14-december-2026",
   featured: true,
+  imageUrl: "/news/generated/borssverige-2026-12-14.png",
+  thumbnailImageUrl: "/news/generated/borssverige-2026-12-14.png",
+  imageAlt: "BörsSverige 2026-12-14 – DivLabs morgonöversikt över svenska börsnyheter.",
   readingMinutes: 4,
   seoTitle: "Bokusgruppen: 2,1 miljoner e-postadresser berörs",
   seoDescription:
