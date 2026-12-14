@@ -18,6 +18,9 @@ export const NORDEN_I_CENTRUM_14_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-14T08:01:32+01:00",
   url: "/news/norden-i-centrum-14-december-2026",
   featured: true,
+  imageUrl: "/news/generated/norden-i-centrum-2026-12-14.png",
+  thumbnailImageUrl: "/news/generated/norden-i-centrum-2026-12-14.png",
+  imageAlt: "Norden i centrum 2026-12-14 – DivLabs morgonöversikt över nordiska börsnyheter.",
   readingMinutes: 4,
   seoTitle: "Sobi byter vd – nya data från Cantargia",
   seoDescription:
