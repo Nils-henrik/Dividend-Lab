@@ -21,6 +21,9 @@ export const USA_I_FOKUS_14_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-14T14:00:08+01:00",
   url: "/news/usa-i-fokus-14-december-2026-oracle-ai-g20-producentpriser",
   featured: true,
+  imageUrl: "/news/generated/usa-i-fokus-2026-12-14.png",
+  thumbnailImageUrl: "/news/generated/usa-i-fokus-2026-12-14.png",
+  imageAlt: "USA i fokus 2026-12-14 – DivLabs översikt över den amerikanska börsmarknaden inför Wall Streets öppning.",
   readingMinutes: 5,
   seoTitle: "Wall Street i dag: Oracle, AI och G20 i fokus",
   seoDescription:
