@@ -19,6 +19,9 @@ export const BOLAGET_I_FOKUS_BTS_14_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-14T10:59:27+01:00",
   url: "/news/bolaget-i-fokus-14-december-2026",
   featured: true,
+  imageUrl: "/news/generated/bolaget-i-fokus-2026-12-14.png",
+  thumbnailImageUrl: "/news/generated/bolaget-i-fokus-2026-12-14.png",
+  imageAlt: "Bolaget i fokus 2026-12-14 – DivLabs artikel om dagens mest intressanta bolagshändelse.",
   readingMinutes: 4,
   seoTitle: "BTS ser AI-intäkter över 23 MUSD i Q1 2027",
   seoDescription:
