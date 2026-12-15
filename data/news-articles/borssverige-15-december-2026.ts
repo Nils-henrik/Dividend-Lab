@@ -20,6 +20,9 @@ export const BORSSVERIGE_15_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-15T08:19:33+01:00",
   url: "/news/borssverige-15-december-2026",
   featured: true,
+  imageUrl: "/news/generated/borssverige-2026-12-15.png",
+  thumbnailImageUrl: "/news/generated/borssverige-2026-12-15.png",
+  imageAlt: "BörsSverige 2026-12-15 – DivLabs morgonöversikt över svenska börsnyheter.",
   readingMinutes: 4,
   seoTitle: "Besqab inför utdelningsmål – Waystream får order på 20 MSEK",
   seoDescription:
