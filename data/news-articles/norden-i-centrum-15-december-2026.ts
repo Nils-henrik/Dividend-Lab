@@ -20,6 +20,9 @@ export const NORDEN_I_CENTRUM_15_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-15T08:06:06+01:00",
   url: "/news/norden-i-centrum-15-december-2026",
   featured: true,
+  imageUrl: "/news/generated/norden-i-centrum-2026-12-15.png",
+  thumbnailImageUrl: "/news/generated/norden-i-centrum-2026-12-15.png",
+  imageAlt: "Norden i centrum 2026-12-15 – DivLabs morgonöversikt över nordiska börsnyheter.",
   readingMinutes: 5,
   seoTitle: "Surgical Science skriver ned 2 miljarder – Hydro varnar",
   seoDescription:
