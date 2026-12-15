@@ -18,6 +18,9 @@ export const BOLAGET_I_FOKUS_ZENICOR_15_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-15T11:02:24+01:00",
   url: "/news/bolaget-i-fokus-15-december-2026",
   featured: true,
+  imageUrl: "/news/generated/bolaget-i-fokus-2026-12-15.png",
+  thumbnailImageUrl: "/news/generated/bolaget-i-fokus-2026-12-15.png",
+  imageAlt: "Bolaget i fokus 2026-12-15 – DivLabs artikel om dagens mest intressanta bolagshändelse.",
   readingMinutes: 5,
   seoTitle: "Bittium lägger bud på Zenicor – erbjuder 1,40 kronor",
   seoDescription:
