@@ -21,6 +21,9 @@ export const USA_I_FOKUS_16_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-16T14:00:11+01:00",
   url: "/news/usa-i-fokus-16-december-2026-ppi-ai-terminer-detaljhandel",
   featured: true,
+  imageUrl: "/news/generated/usa-i-fokus-2026-12-16.png",
+  thumbnailImageUrl: "/news/generated/usa-i-fokus-2026-12-16.png",
+  imageAlt: "USA i fokus 2026-12-16 – DivLabs översikt över den amerikanska börsmarknaden inför Wall Streets öppning.",
   readingMinutes: 5,
   seoTitle: "USA inför öppning: PPI, AI-terminer och detaljhandel",
   seoDescription:
