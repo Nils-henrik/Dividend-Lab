@@ -19,6 +19,9 @@ export const BORSSVERIGE_16_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-16T08:17:31+01:00",
   url: "/news/borssverige-16-december-2026",
   featured: true,
+  imageUrl: "/news/generated/borssverige-2026-12-16.png",
+  thumbnailImageUrl: "/news/generated/borssverige-2026-12-16.png",
+  imageAlt: "BörsSverige 2026-12-16 – DivLabs morgonöversikt över svenska börsnyheter.",
   readingMinutes: 5,
   seoTitle: "Castellum säljer för 2,3 miljarder – Mendus visar KML-data",
   seoDescription:
