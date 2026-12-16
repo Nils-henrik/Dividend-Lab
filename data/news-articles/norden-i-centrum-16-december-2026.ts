@@ -20,6 +20,9 @@ export const NORDEN_I_CENTRUM_16_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-16T07:58:46+01:00",
   url: "/news/norden-i-centrum-16-december-2026",
   featured: true,
+  imageUrl: "/news/generated/norden-i-centrum-2026-12-16.png",
+  thumbnailImageUrl: "/news/generated/norden-i-centrum-2026-12-16.png",
+  imageAlt: "Norden i centrum 2026-12-16 – DivLabs morgonöversikt över nordiska börsnyheter.",
   readingMinutes: 5,
   seoTitle: "Stora Enso får ja till Bergslagets Skogar – TGS får kontrakt",
   seoDescription:
