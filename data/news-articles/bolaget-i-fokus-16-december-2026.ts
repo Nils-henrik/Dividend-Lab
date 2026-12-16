@@ -18,6 +18,9 @@ export const BOLAGET_I_FOKUS_BIOVICA_16_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-16T10:56:42+01:00",
   url: "/news/bolaget-i-fokus-16-december-2026",
   featured: true,
+  imageUrl: "/news/generated/bolaget-i-fokus-2026-12-16.png",
+  thumbnailImageUrl: "/news/generated/bolaget-i-fokus-2026-12-16.png",
+  imageAlt: "Bolaget i fokus 2026-12-16 – DivLabs artikel om dagens mest intressanta bolagshändelse.",
   readingMinutes: 5,
   seoTitle: "Biovica växer 15 procent och får order på 216 000 dollar",
   seoDescription:
