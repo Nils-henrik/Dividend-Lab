@@ -21,6 +21,9 @@ export const USA_I_FOKUS_17_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-17T14:04:46+01:00",
   url: "/news/usa-i-fokus-17-december-2026-jabil-lennar-micron-terminer",
   featured: true,
+  imageUrl: "/news/generated/usa-i-fokus-2026-12-17.png",
+  thumbnailImageUrl: "/news/generated/usa-i-fokus-2026-12-17.png",
+  imageAlt: "USA i fokus 2026-12-17 – DivLabs översikt över den amerikanska börsmarknaden inför Wall Streets öppning.",
   readingMinutes: 5,
   seoTitle: "USA inför öppning: Jabil, Lennar och Micron i fokus",
   seoDescription:
