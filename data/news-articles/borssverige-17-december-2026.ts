@@ -18,6 +18,9 @@ export const BORSSVERIGE_17_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-17T08:20:34+01:00",
   url: "/news/borssverige-17-december-2026",
   featured: true,
+  imageUrl: "/news/generated/borssverige-2026-12-17.png",
+  thumbnailImageUrl: "/news/generated/borssverige-2026-12-17.png",
+  imageAlt: "BörsSverige 2026-12-17 – DivLabs morgonöversikt över svenska börsnyheter.",
   readingMinutes: 4,
   seoTitle: "Mycronic får order på upp till 52 miljoner dollar",
   seoDescription:
