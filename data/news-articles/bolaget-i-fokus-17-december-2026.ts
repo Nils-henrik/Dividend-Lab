@@ -18,6 +18,9 @@ export const BOLAGET_I_FOKUS_QLIRO_17_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-17T11:00:06+01:00",
   url: "/news/bolaget-i-fokus-17-december-2026",
   featured: true,
+  imageUrl: "/news/generated/bolaget-i-fokus-2026-12-17.png",
+  thumbnailImageUrl: "/news/generated/bolaget-i-fokus-2026-12-17.png",
+  imageAlt: "Bolaget i fokus 2026-12-17 – DivLabs artikel om dagens mest intressanta bolagshändelse.",
   readingMinutes: 5,
   seoTitle: "Qliros budkommitté rekommenderar Svea Banks bud",
   seoDescription:
