@@ -21,6 +21,9 @@ export const USA_I_FOKUS_18_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-18T14:01:49+01:00",
   url: "/news/usa-i-fokus-18-december-2026-micron-nike-bostadsstarter",
   featured: true,
+  imageUrl: "/news/generated/usa-i-fokus-2026-12-18.png",
+  thumbnailImageUrl: "/news/generated/usa-i-fokus-2026-12-18.png",
+  imageAlt: "USA i fokus 2026-12-18 – DivLabs översikt över den amerikanska börsmarknaden inför Wall Streets öppning.",
   readingMinutes: 5,
   seoTitle: "USA inför öppning: Micron, Nike och bostadsstarter",
   seoDescription:
