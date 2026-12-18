@@ -20,6 +20,9 @@ export const NORDEN_I_CENTRUM_18_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-18T08:04:44+01:00",
   url: "/news/norden-i-centrum-18-december-2026",
   featured: true,
+  imageUrl: "/news/generated/norden-i-centrum-2026-12-18.png",
+  thumbnailImageUrl: "/news/generated/norden-i-centrum-2026-12-18.png",
+  imageAlt: "Norden i centrum 2026-12-18 – DivLabs morgonöversikt över nordiska börsnyheter.",
   readingMinutes: 5,
   seoTitle: "Novo får FDA-ja för Glemway – Norge håller räntan",
   seoDescription:
