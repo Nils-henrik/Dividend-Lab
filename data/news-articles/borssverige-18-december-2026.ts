@@ -19,6 +19,9 @@ export const BORSSVERIGE_18_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-18T08:23:03+01:00",
   url: "/news/borssverige-18-december-2026",
   featured: true,
+  imageUrl: "/news/generated/borssverige-2026-12-18.png",
+  thumbnailImageUrl: "/news/generated/borssverige-2026-12-18.png",
+  imageAlt: "BörsSverige 2026-12-18 – DivLabs morgonöversikt över svenska börsnyheter.",
   readingMinutes: 5,
   seoTitle: "SkiStar Q1: omsättningen ökar – investerar 700 MSEK",
   seoDescription:
