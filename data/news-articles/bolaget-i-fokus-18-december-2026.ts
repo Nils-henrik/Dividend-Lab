@@ -17,6 +17,9 @@ export const BOLAGET_I_FOKUS_SKF_18_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-18T11:02:00+01:00",
   url: "/news/bolaget-i-fokus-18-december-2026",
   featured: true,
+  imageUrl: "/news/generated/bolaget-i-fokus-2026-12-18.png",
+  thumbnailImageUrl: "/news/generated/bolaget-i-fokus-2026-12-18.png",
+  imageAlt: "Bolaget i fokus 2026-12-18 – DivLabs artikel om dagens mest intressanta bolagshändelse.",
   readingMinutes: 5,
   seoTitle: "SKF köper Dynamox för 110 MUSD – satsar på AI-tjänster",
   seoDescription:
