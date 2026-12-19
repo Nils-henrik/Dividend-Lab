@@ -20,6 +20,9 @@ export const NORDEN_I_CENTRUM_19_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-19T07:58:07+01:00",
   url: "/news/norden-i-centrum-19-december-2026",
   featured: true,
+  imageUrl: "/news/generated/norden-i-centrum-2026-12-19.png",
+  thumbnailImageUrl: "/news/generated/norden-i-centrum-2026-12-19.png",
+  imageAlt: "Norden i centrum 2026-12-19 – DivLabs morgonöversikt över nordiska börsnyheter.",
   readingMinutes: 5,
   seoTitle: "Veckan som gått: Nordiska räntor och Novo FDA-besked",
   seoDescription:
