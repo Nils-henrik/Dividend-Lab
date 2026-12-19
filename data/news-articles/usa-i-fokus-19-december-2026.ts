@@ -21,6 +21,9 @@ export const USA_I_FOKUS_19_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-19T14:06:44+01:00",
   url: "/news/usa-i-fokus-19-december-2026-chiprally-micron-jabil-makro",
   featured: true,
+  imageUrl: "/news/generated/usa-i-fokus-2026-12-19.png",
+  thumbnailImageUrl: "/news/generated/usa-i-fokus-2026-12-19.png",
+  imageAlt: "USA i fokus 2026-12-19 – DivLabs översikt över den amerikanska börsmarknaden inför Wall Streets öppning.",
   readingMinutes: 5,
   seoTitle: "USA veckan: Nasdaq steg, Micron föll efter rekordrapport",
   seoDescription:
