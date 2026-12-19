@@ -19,6 +19,9 @@ export const BORSSVERIGE_19_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-19T08:26:44+01:00",
   url: "/news/borssverige-19-december-2026",
   featured: true,
+  imageUrl: "/news/generated/borssverige-2026-12-19.png",
+  thumbnailImageUrl: "/news/generated/borssverige-2026-12-19.png",
+  imageAlt: "BörsSverige 2026-12-19 – DivLabs morgonöversikt över svenska börsnyheter.",
   readingMinutes: 5,
   seoTitle: "Saab får Gripenorder på 22,6 miljarder – Volvo gör fabriksaffärer",
   seoDescription:
