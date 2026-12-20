@@ -22,6 +22,9 @@ export const USA_I_FOKUS_20_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-20T14:03:12+01:00",
   url: "/news/usa-i-fokus-20-december-2026-pce-bnp-julhandel",
   featured: true,
+  imageUrl: "/news/generated/usa-i-fokus-2026-12-20.png",
+  thumbnailImageUrl: "/news/generated/usa-i-fokus-2026-12-20.png",
+  imageAlt: "USA i fokus 2026-12-20 – DivLabs översikt över den amerikanska börsmarknaden inför Wall Streets öppning.",
   readingMinutes: 5,
   seoTitle: "USA veckan: PCE, BNP och julförkortad handel",
   seoDescription:
