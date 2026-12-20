@@ -20,6 +20,9 @@ export const BORSSVERIGE_20_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-20T08:19:35+01:00",
   url: "/news/borssverige-20-december-2026",
   featured: true,
+  imageUrl: "/news/generated/borssverige-2026-12-20.png",
+  thumbnailImageUrl: "/news/generated/borssverige-2026-12-20.png",
+  imageAlt: "BörsSverige 2026-12-20 – DivLabs morgonöversikt över svenska börsnyheter.",
   readingMinutes: 4,
   seoTitle: "Börsveckan: Riksbanksprotokoll, konsumtion och Qliro",
   seoDescription:
