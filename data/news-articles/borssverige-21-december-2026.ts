@@ -18,7 +18,9 @@ export const BORSSVERIGE_21_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-21T08:29:48+01:00",
   url: "/news/borssverige-21-december-2026",
   featured: true,
-  imageAlt: "BörsSverige 2026-12-21 – BONESUPPORTS FDA-besked och Fasadgruppens vd-utnämning.",
+  imageUrl: "/news/generated/borssverige-2026-12-21.png",
+  thumbnailImageUrl: "/news/generated/borssverige-2026-12-21.png",
+  imageAlt: "BörsSverige 2026-12-21 – DivLabs morgonöversikt över svenska börsnyheter.",
   readingMinutes: 4,
   seoTitle: "BONESUPPORT: FDA kräver mer data för CERAMENT V",
   seoDescription:
