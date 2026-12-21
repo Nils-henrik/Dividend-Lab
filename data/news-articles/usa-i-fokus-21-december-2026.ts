@@ -21,6 +21,9 @@ export const USA_I_FOKUS_21_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-21T13:57:22+01:00",
   url: "/news/usa-i-fokus-21-december-2026-terminer-nasdaq-100-paychex-kb-home",
   featured: true,
+  imageUrl: "/news/generated/usa-i-fokus-2026-12-21.png",
+  thumbnailImageUrl: "/news/generated/usa-i-fokus-2026-12-21.png",
+  imageAlt: "USA i fokus 2026-12-21 – DivLabs översikt över den amerikanska börsmarknaden inför Wall Streets öppning.",
   readingMinutes: 5,
   seoTitle: "USA inför öppning: Nasdaq-100 möbleras om och terminer stiger",
   seoDescription:
