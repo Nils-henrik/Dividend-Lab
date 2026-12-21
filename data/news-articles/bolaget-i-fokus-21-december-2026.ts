@@ -19,7 +19,9 @@ export const BOLAGET_I_FOKUS_HANSA_21_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-21T11:06:41+01:00",
   url: "/news/bolaget-i-fokus-21-december-2026",
   featured: true,
-  imageAlt: "Bolaget i fokus 2026-12-21 – fördjupning om Hansa Biopharmas regulatoriska väg i USA och Europa.",
+  imageUrl: "/news/generated/bolaget-i-fokus-2026-12-21.png",
+  thumbnailImageUrl: "/news/generated/bolaget-i-fokus-2026-12-21.png",
+  imageAlt: "Bolaget i fokus 2026-12-21 – DivLabs artikel om dagens mest intressanta bolagshändelse.",
   readingMinutes: 5,
   seoTitle: "Hansa Biopharma: FDA kräver tillverkningsåtgärder",
   seoDescription:
