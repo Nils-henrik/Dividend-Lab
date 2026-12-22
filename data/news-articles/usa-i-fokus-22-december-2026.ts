@@ -21,7 +21,9 @@ export const USA_I_FOKUS_22_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-22T14:01:50+01:00",
   url: "/news/usa-i-fokus-22-december-2026-chipforslag-nvidia-paychex-kb-home",
   featured: true,
-  imageAlt: "USA i fokus 2026-12-22 – DivLabs översikt över Wall Street inför öppning.",
+  imageUrl: "/news/generated/usa-i-fokus-2026-12-22.png",
+  thumbnailImageUrl: "/news/generated/usa-i-fokus-2026-12-22.png",
+  imageAlt: "USA i fokus 2026-12-22 – DivLabs översikt över den amerikanska börsmarknaden inför Wall Streets öppning.",
   readingMinutes: 5,
   seoTitle: "USA inför öppning: chipförslag pressar Nasdaq och Nvidia",
   seoDescription:
