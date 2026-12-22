@@ -20,6 +20,9 @@ export const BORSSVERIGE_22_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-22T08:20:34+01:00",
   url: "/news/borssverige-22-december-2026",
   featured: true,
+  imageUrl: "/news/generated/borssverige-2026-12-22.png",
+  thumbnailImageUrl: "/news/generated/borssverige-2026-12-22.png",
+  imageAlt: "BörsSverige 2026-12-22 – DivLabs morgonöversikt över svenska börsnyheter.",
   readingMinutes: 5,
   seoTitle: "Medivir får 30 miljoner dollar – AstraZeneca når fas III-mål",
   seoDescription:
