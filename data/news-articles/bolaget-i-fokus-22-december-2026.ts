@@ -18,6 +18,9 @@ export const BOLAGET_I_FOKUS_VUXEN_22_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-22T11:05:54+01:00",
   url: "/news/bolaget-i-fokus-22-december-2026",
   featured: true,
+  imageUrl: "/news/generated/bolaget-i-fokus-2026-12-22.png",
+  thumbnailImageUrl: "/news/generated/bolaget-i-fokus-2026-12-22.png",
+  imageAlt: "Bolaget i fokus 2026-12-22 – DivLabs artikel om dagens mest intressanta bolagshändelse.",
   readingMinutes: 5,
   seoTitle: "Vuxen Group växer 20 procent och sätter nya finansiella mål",
   seoDescription:
