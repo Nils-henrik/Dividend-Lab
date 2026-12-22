@@ -19,6 +19,9 @@ export const NORDEN_I_CENTRUM_22_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-22T07:59:07+01:00",
   url: "/news/norden-i-centrum-22-december-2026",
   featured: true,
+  imageUrl: "/news/generated/norden-i-centrum-2026-12-22.png",
+  thumbnailImageUrl: "/news/generated/norden-i-centrum-2026-12-22.png",
+  imageAlt: "Norden i centrum 2026-12-22 – DivLabs morgonöversikt över nordiska börsnyheter.",
   readingMinutes: 5,
   seoTitle: "BW Offshore ökar i BW Opal – SKF köper Luberr",
   seoDescription:
