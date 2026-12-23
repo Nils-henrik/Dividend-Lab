@@ -19,6 +19,9 @@ export const NORDEN_I_CENTRUM_23_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-23T08:01:40+01:00",
   url: "/news/norden-i-centrum-23-december-2026",
   featured: true,
+  imageUrl: "/news/generated/norden-i-centrum-2026-12-23.png",
+  thumbnailImageUrl: "/news/generated/norden-i-centrum-2026-12-23.png",
+  imageAlt: "Norden i centrum 2026-12-23 – DivLabs morgonöversikt över nordiska börsnyheter.",
   readingMinutes: 5,
   seoTitle: "Munters säljer Speria – Bravida får order på 1,8 miljarder",
   seoDescription:
