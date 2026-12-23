@@ -19,6 +19,9 @@ export const BORSSVERIGE_23_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-23T08:25:11+01:00",
   url: "/news/borssverige-23-december-2026",
   featured: true,
+  imageUrl: "/news/generated/borssverige-2026-12-23.png",
+  thumbnailImageUrl: "/news/generated/borssverige-2026-12-23.png",
+  imageAlt: "BörsSverige 2026-12-23 – DivLabs morgonöversikt över svenska börsnyheter.",
   readingMinutes: 5,
   seoTitle: "Viscaria säkrar finansiering – planerar emissioner på 1,25 miljarder",
   seoDescription:
