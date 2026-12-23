@@ -17,6 +17,9 @@ export const BOLAGET_I_FOKUS_CAMURUS_23_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-23T11:04:59+01:00",
   url: "/news/bolaget-i-fokus-23-december-2026",
   featured: true,
+  imageUrl: "/news/generated/bolaget-i-fokus-2026-12-23.png",
+  thumbnailImageUrl: "/news/generated/bolaget-i-fokus-2026-12-23.png",
+  imageAlt: "Bolaget i fokus 2026-12-23 – DivLabs artikel om dagens mest intressanta bolagshändelse.",
   readingMinutes: 4,
   seoTitle: "Camurus lämnar in Oclaiz på nytt till FDA – nästa steg för CAM2029",
   seoDescription:
