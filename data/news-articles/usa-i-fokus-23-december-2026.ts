@@ -21,7 +21,9 @@ export const USA_I_FOKUS_23_DECEMBER_2026_ARTICLE: NewsArticle = {
   publishedAt: "2026-12-23T13:58:23+01:00",
   url: "/news/usa-i-fokus-23-december-2026-pce-paychex-kb-home",
   featured: true,
-  imageAlt: "USA i fokus 2026-12-23 – DivLabs översikt över Wall Street inför öppning.",
+  imageUrl: "/news/generated/usa-i-fokus-2026-12-23.png",
+  thumbnailImageUrl: "/news/generated/usa-i-fokus-2026-12-23.png",
+  imageAlt: "USA i fokus 2026-12-23 – DivLabs översikt över den amerikanska börsmarknaden inför Wall Streets öppning.",
   readingMinutes: 6,
   seoTitle: "USA inför öppning: PCE, Paychex och KB Home i fokus",
   seoDescription:
